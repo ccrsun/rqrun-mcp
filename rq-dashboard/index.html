@@ -67,7 +67,7 @@ body {
 .icon-btn:hover { border-color:var(--accent); transform:translateY(-1px); }
 
 /* ---------- scoreboard ---------- */
-.scoreboard { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin:20px 0 18px; }
+.scoreboard { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:12px; margin:20px 0 18px; }
 .hero-kpi { grid-column:span 2; grid-row:span 2; position:relative; overflow:hidden;
             border:1px solid var(--line); border-radius:16px;
             background:linear-gradient(160deg,var(--surface-2),var(--surface) 58%);
@@ -160,7 +160,7 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
 }
 
 /* ---------- responsive ---------- */
-@media (max-width:1080px) {
+@media (max-width:860px) {
   .scoreboard { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .hero-kpi { grid-column:1 / -1; grid-row:auto; }
 }
