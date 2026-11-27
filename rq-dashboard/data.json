@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27 16:51",
+ "generated": "2026-11-27 17:06",
  "years": [
   "2026",
   "2025",
@@ -17,6 +17,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -52,6 +55,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -87,6 +93,9 @@
      "count": 1,
      "load": 8.5,
      "sec": 2160,
+     "cad": 102.0,
+     "str": null,
+     "hr": 133.0,
      "st": {
       "fit": 4.88,
       "fat": 1.12,
@@ -122,6 +131,9 @@
      "count": 15,
      "load": 148.2,
      "sec": 25200,
+     "cad": 163.0,
+     "str": null,
+     "hr": 139.0,
      "st": {
       "fit": 6.79,
       "fat": 7.68,
@@ -157,6 +169,9 @@
      "count": 18,
      "load": 330.7,
      "sec": 46440,
+     "cad": 163.0,
+     "str": null,
+     "hr": 142.0,
      "st": {
       "fit": 8.71,
       "fat": 12.4,
@@ -192,6 +207,9 @@
      "count": 24,
      "load": 388.9,
      "sec": 69120,
+     "cad": 173.0,
+     "str": null,
+     "hr": 141.0,
      "st": {
       "fit": 10.56,
       "fat": 11.6,
@@ -227,6 +245,9 @@
      "count": 25,
      "load": 393.3,
      "sec": 87120,
+     "cad": 175.0,
+     "str": null,
+     "hr": 137.0,
      "st": {
       "fit": 11.29,
       "fat": 10.27,
@@ -262,6 +283,9 @@
      "count": 23,
      "load": 423.2,
      "sec": 87480,
+     "cad": 177.0,
+     "str": 0.99,
+     "hr": 139.0,
      "st": {
       "fit": 12.29,
       "fat": 12.65,
@@ -297,6 +321,9 @@
      "count": 19,
      "load": 359.6,
      "sec": 87840,
+     "cad": 176.0,
+     "str": 0.97,
+     "hr": 137.0,
      "st": {
       "fit": 12.09,
       "fat": 13.85,
@@ -332,6 +359,9 @@
      "count": 22,
      "load": 432.2,
      "sec": 96840,
+     "cad": 182.0,
+     "str": null,
+     "hr": 139.0,
      "st": {
       "fit": 12.81,
       "fat": 12.66,
@@ -367,6 +397,9 @@
      "count": 23,
      "load": 332.9,
      "sec": 86400,
+     "cad": 187.0,
+     "str": 1.08,
+     "hr": 137.0,
      "st": {
       "fit": 10.66,
       "fat": 4.47,
@@ -402,6 +435,9 @@
      "count": 34,
      "load": 288.4,
      "sec": 50760,
+     "cad": 184.0,
+     "str": 1.14,
+     "hr": 141.0,
      "st": {
       "fit": 9.48,
       "fat": 5.29,
@@ -439,6 +475,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -474,6 +513,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -509,6 +551,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -544,6 +589,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -579,6 +627,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -614,6 +665,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -649,6 +703,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -684,6 +741,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -719,6 +779,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -754,6 +817,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -789,6 +855,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -824,6 +893,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0,
       "fat": 0,
@@ -859,6 +931,9 @@
      "count": 1,
      "load": 8.5,
      "sec": 2030,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.5,
       "fat": 2.29,
@@ -894,6 +969,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 4.65,
       "fat": 0.84,
@@ -929,6 +1007,9 @@
      "count": 2,
      "load": 10.2,
      "sec": 2665,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.73,
       "fat": 1.79,
@@ -964,6 +1045,9 @@
      "count": 3,
      "load": 41.9,
      "sec": 7669,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.77,
       "fat": 5.72,
@@ -999,6 +1083,9 @@
      "count": 5,
      "load": 44.9,
      "sec": 9150,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.7,
       "fat": 6.52,
@@ -1034,6 +1121,9 @@
      "count": 5,
      "load": 51.3,
      "sec": 5626,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.79,
       "fat": 7.68,
@@ -1069,6 +1159,9 @@
      "count": 6,
      "load": 96.6,
      "sec": 13617,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.86,
       "fat": 12.97,
@@ -1104,6 +1197,9 @@
      "count": 4,
      "load": 100.6,
      "sec": 12066,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 8.88,
       "fat": 15.8,
@@ -1139,6 +1235,9 @@
      "count": 1,
      "load": 7.0,
      "sec": 1486,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.67,
       "fat": 6.71,
@@ -1174,6 +1273,9 @@
      "count": 4,
      "load": 78.6,
      "sec": 11245,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 8.19,
       "fat": 10.08,
@@ -1209,6 +1311,9 @@
      "count": 7,
      "load": 127.8,
      "sec": 17471,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 9.7,
       "fat": 16.39,
@@ -1244,6 +1349,9 @@
      "count": 6,
      "load": 87.8,
      "sec": 18213,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 10.15,
       "fat": 15.62,
@@ -1279,6 +1387,9 @@
      "count": 5,
      "load": 83.0,
      "sec": 13649,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 10.38,
       "fat": 13.62,
@@ -1314,6 +1425,9 @@
      "count": 6,
      "load": 83.5,
      "sec": 15058,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 10.55,
       "fat": 12.08,
@@ -1349,6 +1463,9 @@
      "count": 5,
      "load": 91.3,
      "sec": 16677,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 10.9,
       "fat": 13.14,
@@ -1384,6 +1501,9 @@
      "count": 5,
      "load": 69.1,
      "sec": 18625,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 10.68,
       "fat": 10.69,
@@ -1419,6 +1539,9 @@
      "count": 7,
      "load": 113.3,
      "sec": 24633,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.42,
       "fat": 13.05,
@@ -1454,6 +1577,9 @@
      "count": 6,
      "load": 82.6,
      "sec": 17845,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.38,
       "fat": 11.25,
@@ -1489,6 +1615,9 @@
      "count": 5,
      "load": 91.5,
      "sec": 22194,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.57,
       "fat": 11.85,
@@ -1524,6 +1653,9 @@
      "count": 3,
      "load": 61.9,
      "sec": 14713,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.12,
       "fat": 9.99,
@@ -1559,6 +1691,9 @@
      "count": 6,
      "load": 116.2,
      "sec": 22639,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.88,
       "fat": 13.87,
@@ -1594,6 +1729,9 @@
      "count": 5,
      "load": 100.1,
      "sec": 18785,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 12.17,
       "fat": 13.72,
@@ -1629,6 +1767,9 @@
      "count": 6,
      "load": 99.7,
      "sec": 22105,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 12.42,
       "fat": 13.84,
@@ -1664,6 +1805,9 @@
      "count": 4,
      "load": 67.5,
      "sec": 15806,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.95,
       "fat": 11.08,
@@ -1699,6 +1843,9 @@
      "count": 5,
      "load": 89.6,
      "sec": 25713,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.99,
       "fat": 11.14,
@@ -1734,6 +1881,9 @@
      "count": 4,
      "load": 90.1,
      "sec": 20451,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 12.05,
       "fat": 11.67,
@@ -1769,6 +1919,9 @@
      "count": 4,
      "load": 61.1,
      "sec": 18101,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.54,
       "fat": 10.63,
@@ -1804,6 +1957,9 @@
      "count": 6,
      "load": 109.9,
      "sec": 20148,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 12.11,
       "fat": 13.69,
@@ -1839,6 +1995,9 @@
      "count": 5,
      "load": 89.9,
      "sec": 15486,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 12.13,
       "fat": 12.33,
@@ -1874,6 +2033,9 @@
      "count": 5,
      "load": 107.0,
      "sec": 23769,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 12.55,
       "fat": 14.22,
@@ -1909,6 +2071,9 @@
      "count": 5,
      "load": 100.9,
      "sec": 24046,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 12.8,
       "fat": 14.68,
@@ -1944,6 +2109,9 @@
      "count": 5,
      "load": 107.7,
      "sec": 26048,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 13.12,
       "fat": 14.85,
@@ -1979,6 +2147,9 @@
      "count": 6,
      "load": 104.8,
      "sec": 28311,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 13.34,
       "fat": 14.94,
@@ -2014,6 +2185,9 @@
      "count": 5,
      "load": 98.5,
      "sec": 25235,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 13.45,
       "fat": 15.75,
@@ -2049,6 +2223,9 @@
      "count": 7,
      "load": 121.3,
      "sec": 27836,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 13.28,
       "fat": 13.63,
@@ -2084,6 +2261,9 @@
      "count": 2,
      "load": 11.5,
      "sec": 3644,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.47,
       "fat": 5.65,
@@ -2119,6 +2299,9 @@
      "count": 15,
      "load": 72.2,
      "sec": 15264,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.29,
       "fat": 9.56,
@@ -2154,6 +2337,9 @@
      "count": 10,
      "load": 105.1,
      "sec": 19327,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.79,
       "fat": 12.9,
@@ -2189,6 +2375,9 @@
      "count": 6,
      "load": 53.7,
      "sec": 13594,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 11.13,
       "fat": 9.77,
@@ -2224,6 +2413,9 @@
      "count": 5,
      "load": 56.0,
      "sec": 6776,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 10.62,
       "fat": 8.78,
@@ -2259,6 +2451,9 @@
      "count": 2,
      "load": 11.8,
      "sec": 1401,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 9.48,
       "fat": 5.29,
@@ -4932,6 +5127,9 @@
      "count": 17,
      "load": 36.5,
      "sec": 9000,
+     "cad": 176.0,
+     "str": 1.07,
+     "hr": 136.0,
      "st": {
       "fit": 5.02,
       "fat": 1.25,
@@ -4967,6 +5165,9 @@
      "count": 12,
      "load": 32.0,
      "sec": 12960,
+     "cad": 148.0,
+     "str": 0.94,
+     "hr": 125.0,
      "st": {
       "fit": 3.06,
       "fat": 1.05,
@@ -5002,6 +5203,9 @@
      "count": 5,
      "load": 6.8,
      "sec": 3240,
+     "cad": 161.0,
+     "str": 0.93,
+     "hr": 122.0,
      "st": {
       "fit": 1.56,
       "fat": 0.1,
@@ -5037,6 +5241,9 @@
      "count": 2,
      "load": 11.8,
      "sec": 2880,
+     "cad": 168.0,
+     "str": 1.1,
+     "hr": 131.0,
      "st": {
       "fit": 0.94,
       "fat": 0.14,
@@ -5072,6 +5279,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.45,
       "fat": 0.0,
@@ -5107,6 +5317,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.22,
       "fat": 0.0,
@@ -5142,6 +5355,9 @@
      "count": 3,
      "load": 32.0,
      "sec": 4680,
+     "cad": 171.0,
+     "str": 0.97,
+     "hr": 150.0,
      "st": {
       "fit": 0.47,
       "fat": 0.31,
@@ -5177,6 +5393,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.22,
       "fat": 0.0,
@@ -5212,6 +5431,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.11,
       "fat": 0.0,
@@ -5247,6 +5469,9 @@
      "count": 13,
      "load": 209.9,
      "sec": 44640,
+     "cad": 174.0,
+     "str": 0.94,
+     "hr": 143.0,
      "st": {
       "fit": 4.08,
       "fat": 12.51,
@@ -5282,6 +5507,9 @@
      "count": 17,
      "load": 242.6,
      "sec": 58680,
+     "cad": 176.0,
+     "str": 1.0,
+     "hr": 139.0,
      "st": {
       "fit": 5.75,
       "fat": 5.76,
@@ -5317,6 +5545,9 @@
      "count": 20,
      "load": 267.5,
      "sec": 61200,
+     "cad": 176.0,
+     "str": 1.06,
+     "hr": 140.0,
      "st": {
       "fit": 7.41,
       "fat": 10.91,
@@ -5354,6 +5585,9 @@
      "count": 2,
      "load": 9.0,
      "sec": 1176,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 8.01,
       "fat": 2.22,
@@ -5389,6 +5623,9 @@
      "count": 4,
      "load": 9.4,
      "sec": 1216,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.99,
       "fat": 1.76,
@@ -5424,6 +5661,9 @@
      "count": 5,
      "load": 3.8,
      "sec": 996,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.99,
       "fat": 0.95,
@@ -5459,6 +5699,9 @@
      "count": 6,
      "load": 14.4,
      "sec": 5499,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.39,
       "fat": 1.92,
@@ -5494,6 +5737,9 @@
      "count": 1,
      "load": 0.5,
      "sec": 229,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 4.57,
       "fat": 0.77,
@@ -5529,6 +5775,9 @@
      "count": 3,
      "load": 3.8,
      "sec": 2017,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.95,
       "fat": 0.59,
@@ -5564,6 +5813,9 @@
      "count": 3,
      "load": 21.4,
      "sec": 7499,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.81,
       "fat": 2.45,
@@ -5599,6 +5851,9 @@
      "count": 3,
      "load": 2.9,
      "sec": 1226,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.28,
       "fat": 1.08,
@@ -5634,6 +5889,9 @@
      "count": 2,
      "load": 3.5,
      "sec": 1859,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.85,
       "fat": 0.68,
@@ -5669,6 +5927,9 @@
      "count": 2,
      "load": 6.0,
      "sec": 2468,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.54,
       "fat": 0.8,
@@ -5704,6 +5965,9 @@
      "count": 1,
      "load": 0.2,
      "sec": 93,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.16,
       "fat": 0.32,
@@ -5739,6 +6003,9 @@
      "count": 1,
      "load": 0.3,
      "sec": 443,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.83,
       "fat": 0.16,
@@ -5774,6 +6041,9 @@
      "count": 1,
      "load": 0.3,
      "sec": 246,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.56,
       "fat": 0.1,
@@ -5809,6 +6079,9 @@
      "count": 1,
      "load": 1.5,
      "sec": 442,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.35,
       "fat": 0.16,
@@ -5844,6 +6117,9 @@
      "count": 1,
      "load": 10.4,
      "sec": 2318,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.38,
       "fat": 1.39,
@@ -5879,6 +6155,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.17,
       "fat": 0.51,
@@ -5914,6 +6193,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.99,
       "fat": 0.19,
@@ -5949,6 +6231,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.84,
       "fat": 0.07,
@@ -5984,6 +6269,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.71,
       "fat": 0.03,
@@ -6019,6 +6307,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.6,
       "fat": 0.01,
@@ -6054,6 +6345,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.51,
       "fat": 0.0,
@@ -6089,6 +6383,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.43,
       "fat": 0.0,
@@ -6124,6 +6421,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.36,
       "fat": 0.0,
@@ -6159,6 +6459,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.31,
       "fat": 0.0,
@@ -6194,6 +6497,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.26,
       "fat": 0.0,
@@ -6229,6 +6535,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.22,
       "fat": 0.0,
@@ -6264,6 +6573,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.19,
       "fat": 0.0,
@@ -6299,6 +6611,9 @@
      "count": 2,
      "load": 30.1,
      "sec": 4197,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.66,
       "fat": 3.11,
@@ -6334,6 +6649,9 @@
      "count": 1,
      "load": 1.8,
      "sec": 360,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.59,
       "fat": 1.28,
@@ -6369,6 +6687,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.5,
       "fat": 0.47,
@@ -6404,6 +6725,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.43,
       "fat": 0.17,
@@ -6439,6 +6763,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.36,
       "fat": 0.06,
@@ -6474,6 +6801,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.31,
       "fat": 0.02,
@@ -6509,6 +6839,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.26,
       "fat": 0.01,
@@ -6544,6 +6877,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.22,
       "fat": 0.0,
@@ -6579,6 +6915,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.19,
       "fat": 0.0,
@@ -6614,6 +6953,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.16,
       "fat": 0.0,
@@ -6649,6 +6991,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.13,
       "fat": 0.0,
@@ -6684,6 +7029,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.11,
       "fat": 0.0,
@@ -6719,6 +7067,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.09,
       "fat": 0.0,
@@ -6754,6 +7105,9 @@
      "count": 1,
      "load": 10.5,
      "sec": 2402,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.24,
       "fat": 1.37,
@@ -6789,6 +7143,9 @@
      "count": 3,
      "load": 49.4,
      "sec": 10812,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.29,
       "fat": 5.92,
@@ -6824,6 +7181,9 @@
      "count": 5,
      "load": 98.6,
      "sec": 18902,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.22,
       "fat": 11.49,
@@ -6859,6 +7219,9 @@
      "count": 6,
      "load": 88.8,
      "sec": 20490,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 4.64,
       "fat": 12.96,
@@ -6894,6 +7257,9 @@
      "count": 5,
      "load": 77.5,
      "sec": 20195,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.58,
       "fat": 11.68,
@@ -6929,6 +7295,9 @@
      "count": 5,
      "load": 63.3,
      "sec": 17559,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.11,
       "fat": 11.0,
@@ -6964,6 +7333,9 @@
      "count": 4,
      "load": 44.0,
      "sec": 10132,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.11,
       "fat": 7.72,
@@ -6999,6 +7371,9 @@
      "count": 1,
      "load": 20.4,
      "sec": 3001,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.62,
       "fat": 4.99,
@@ -7034,6 +7409,9 @@
      "count": 5,
      "load": 77.2,
      "sec": 15267,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.44,
       "fat": 9.89,
@@ -7069,6 +7447,9 @@
      "count": 3,
      "load": 39.1,
      "sec": 8156,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.29,
       "fat": 7.44,
@@ -7104,6 +7485,9 @@
      "count": 5,
      "load": 70.5,
      "sec": 15224,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.86,
       "fat": 9.85,
@@ -7139,6 +7523,9 @@
      "count": 6,
      "load": 70.4,
      "sec": 19107,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.35,
       "fat": 10.9,
@@ -7174,6 +7561,9 @@
      "count": 1,
      "load": 10.4,
      "sec": 3349,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.41,
       "fat": 10.91,
@@ -9854,6 +10244,9 @@
      "count": 14,
      "load": 206.7,
      "sec": 47520,
+     "cad": 169.0,
+     "str": 1.04,
+     "hr": 135.0,
      "st": {
       "fit": 6.98,
       "fat": 6.76,
@@ -9889,6 +10282,9 @@
      "count": 19,
      "load": 219.6,
      "sec": 57240,
+     "cad": 177.0,
+     "str": 1.06,
+     "hr": 136.0,
      "st": {
       "fit": 7.48,
       "fat": 9.99,
@@ -9924,6 +10320,9 @@
      "count": 2,
      "load": 8.7,
      "sec": 3960,
+     "cad": 180.0,
+     "str": 1.0,
+     "hr": 132.0,
      "st": {
       "fit": 3.68,
       "fat": 0.15,
@@ -9959,6 +10358,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.8,
       "fat": 0.0,
@@ -9994,6 +10396,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.86,
       "fat": 0.0,
@@ -10029,6 +10434,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.42,
       "fat": 0.0,
@@ -10064,6 +10472,9 @@
      "count": 1,
      "load": 7.4,
      "sec": 1440,
+     "cad": 172.0,
+     "str": 0.88,
+     "hr": 144.0,
      "st": {
       "fit": 0.09,
       "fat": 0.03,
@@ -10099,6 +10510,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.04,
       "fat": 0.0,
@@ -10134,6 +10548,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.02,
       "fat": 0.0,
@@ -10169,6 +10586,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -10204,6 +10624,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -10239,6 +10662,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -10276,6 +10702,9 @@
      "count": 2,
      "load": 27.5,
      "sec": 9883,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.03,
       "fat": 7.59,
@@ -10311,6 +10740,9 @@
      "count": 1,
      "load": 15.3,
      "sec": 2110,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.3,
       "fat": 4.56,
@@ -10346,6 +10778,9 @@
      "count": 4,
      "load": 69.5,
      "sec": 11787,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.81,
       "fat": 8.19,
@@ -10381,6 +10816,9 @@
      "count": 5,
      "load": 78.2,
      "sec": 16782,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.48,
       "fat": 11.17,
@@ -10416,6 +10854,9 @@
      "count": 2,
      "load": 16.3,
      "sec": 6907,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.65,
       "fat": 5.08,
@@ -10451,6 +10892,9 @@
      "count": 4,
      "load": 60.1,
      "sec": 12768,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.93,
       "fat": 7.8,
@@ -10486,6 +10930,9 @@
      "count": 5,
      "load": 43.3,
      "sec": 7172,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.79,
       "fat": 6.75,
@@ -10521,6 +10968,9 @@
      "count": 6,
      "load": 67.2,
      "sec": 23026,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.2,
       "fat": 8.85,
@@ -10556,6 +11006,9 @@
      "count": 5,
      "load": 56.3,
      "sec": 17531,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 7.3,
       "fat": 8.41,
@@ -10591,6 +11044,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 6.18,
       "fat": 3.09,
@@ -10626,6 +11082,9 @@
      "count": 1,
      "load": 1.3,
      "sec": 623,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.26,
       "fat": 1.27,
@@ -10661,6 +11120,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 4.45,
       "fat": 0.47,
@@ -10696,6 +11158,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.77,
       "fat": 0.17,
@@ -10731,6 +11196,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.19,
       "fat": 0.06,
@@ -10766,6 +11234,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.7,
       "fat": 0.02,
@@ -10801,6 +11272,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.29,
       "fat": 0.01,
@@ -10836,6 +11310,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.93,
       "fat": 0.0,
@@ -10871,6 +11348,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.64,
       "fat": 0.0,
@@ -10906,6 +11386,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.39,
       "fat": 0.0,
@@ -10941,6 +11424,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.17,
       "fat": 0.0,
@@ -10976,6 +11462,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.99,
       "fat": 0.0,
@@ -11011,6 +11500,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.84,
       "fat": 0.0,
@@ -11046,6 +11538,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.71,
       "fat": 0.0,
@@ -11081,6 +11576,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.6,
       "fat": 0.0,
@@ -11116,6 +11614,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.51,
       "fat": 0.0,
@@ -11151,6 +11652,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.43,
       "fat": 0.0,
@@ -11186,6 +11690,9 @@
      "count": 1,
      "load": 7.4,
      "sec": 1472,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.17,
       "fat": 0.96,
@@ -11221,6 +11728,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.14,
       "fat": 0.35,
@@ -11256,6 +11766,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.12,
       "fat": 0.13,
@@ -11291,6 +11804,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.1,
       "fat": 0.05,
@@ -11326,6 +11842,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.09,
       "fat": 0.02,
@@ -11361,6 +11880,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.07,
       "fat": 0.01,
@@ -11396,6 +11918,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.06,
       "fat": 0.0,
@@ -11431,6 +11956,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.05,
       "fat": 0.0,
@@ -11466,6 +11994,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.04,
       "fat": 0.0,
@@ -11501,6 +12032,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.04,
       "fat": 0.0,
@@ -11536,6 +12070,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.03,
       "fat": 0.0,
@@ -11571,6 +12108,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.03,
       "fat": 0.0,
@@ -11606,6 +12146,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.02,
       "fat": 0.0,
@@ -11641,6 +12184,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.02,
       "fat": 0.0,
@@ -11676,6 +12222,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.02,
       "fat": 0.0,
@@ -11711,6 +12260,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -11746,6 +12298,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -11781,6 +12336,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -11816,6 +12374,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -11851,6 +12412,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -11886,6 +12450,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -11921,6 +12488,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.01,
       "fat": 0.0,
@@ -11956,6 +12526,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -11991,6 +12564,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -12026,6 +12602,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -12061,6 +12640,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -12096,6 +12678,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -14769,6 +15354,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -14804,6 +15392,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -14839,6 +15430,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -14874,6 +15468,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -14909,6 +15506,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -14944,6 +15544,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -14979,6 +15582,9 @@
      "count": 3,
      "load": 53.6,
      "sec": 9000,
+     "cad": 180.0,
+     "str": 0.88,
+     "hr": 146.0,
      "st": {
       "fit": 1.12,
       "fat": 4.45,
@@ -15014,6 +15620,9 @@
      "count": 0,
      "load": 0.0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.54,
       "fat": 0.05,
@@ -15049,6 +15658,9 @@
      "count": 8,
      "load": 117.8,
      "sec": 32040,
+     "cad": 168.0,
+     "str": 0.81,
+     "hr": 139.0,
      "st": {
       "fit": 2.26,
       "fat": 6.72,
@@ -15084,6 +15696,9 @@
      "count": 10,
      "load": 152.4,
      "sec": 38880,
+     "cad": 175.0,
+     "str": 0.94,
+     "hr": 139.0,
      "st": {
       "fit": 3.8,
       "fat": 7.05,
@@ -15119,10 +15734,13 @@
      "count": 16,
      "load": 244.2,
      "sec": 66600,
+     "cad": 175.0,
+     "str": 0.98,
+     "hr": 135.0,
      "st": {
-      "fit": 6.1,
-      "fat": 7.74,
-      "con": -1.64,
+      "fit": 6.09,
+      "fat": 7.73,
+      "con": -1.63,
       "date": "2026-11-27"
      },
      "5k": {
@@ -15154,6 +15772,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": null,
      "5k": {
       "t": null,
@@ -15186,6 +15807,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15221,6 +15845,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15256,6 +15883,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15291,6 +15921,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15326,6 +15959,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15361,6 +15997,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15396,6 +16035,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15431,6 +16073,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15466,6 +16111,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15501,6 +16149,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15536,6 +16187,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15571,6 +16225,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15606,6 +16263,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15641,6 +16301,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15676,6 +16339,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15711,6 +16377,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15746,6 +16415,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15781,6 +16453,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15816,6 +16491,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15851,6 +16529,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15886,6 +16567,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15921,6 +16605,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15956,6 +16643,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -15991,6 +16681,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -16026,6 +16719,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -16061,6 +16757,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -16096,6 +16795,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -16131,6 +16833,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -16166,6 +16871,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.0,
       "fat": 0.0,
@@ -16201,6 +16909,9 @@
      "count": 1,
      "load": 16.2,
      "sec": 2677,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.35,
       "fat": 1.56,
@@ -16236,6 +16947,9 @@
      "count": 2,
      "load": 37.4,
      "sec": 6467,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.07,
       "fat": 3.35,
@@ -16271,6 +16985,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.91,
       "fat": 1.23,
@@ -16306,6 +17023,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.77,
       "fat": 0.45,
@@ -16341,6 +17061,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.65,
       "fat": 0.17,
@@ -16376,6 +17099,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.55,
       "fat": 0.06,
@@ -16411,6 +17137,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.47,
       "fat": 0.02,
@@ -16446,6 +17175,9 @@
      "count": 0,
      "load": 0,
      "sec": 0,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 0.39,
       "fat": 0.01,
@@ -16481,6 +17213,9 @@
      "count": 4,
      "load": 53.9,
      "sec": 13813,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.18,
       "fat": 5.71,
@@ -16516,6 +17251,9 @@
      "count": 2,
      "load": 32.0,
      "sec": 8248,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 1.66,
       "fat": 4.51,
@@ -16551,6 +17289,9 @@
      "count": 3,
      "load": 38.1,
      "sec": 11828,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.2,
       "fat": 4.6,
@@ -16586,6 +17327,9 @@
      "count": 3,
      "load": 29.2,
      "sec": 8862,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.48,
       "fat": 4.18,
@@ -16621,6 +17365,9 @@
      "count": 1,
      "load": 15.4,
      "sec": 3848,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 2.42,
       "fat": 2.82,
@@ -16656,6 +17403,9 @@
      "count": 3,
      "load": 66.1,
      "sec": 14774,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.48,
       "fat": 7.5,
@@ -16691,6 +17441,9 @@
      "count": 2,
      "load": 35.5,
      "sec": 9240,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 3.71,
       "fat": 6.11,
@@ -16726,6 +17479,9 @@
      "count": 4,
      "load": 73.5,
      "sec": 15534,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 4.71,
       "fat": 8.82,
@@ -16761,6 +17517,9 @@
      "count": 5,
      "load": 87.1,
      "sec": 26852,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.84,
       "fat": 10.89,
@@ -16796,6 +17555,9 @@
      "count": 3,
      "load": 45.1,
      "sec": 12227,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
       "fit": 5.88,
       "fat": 7.53,
@@ -16831,10 +17593,13 @@
      "count": 4,
      "load": 38.5,
      "sec": 11808,
+     "cad": null,
+     "str": null,
+     "hr": null,
      "st": {
-      "fit": 6.1,
-      "fat": 7.74,
-      "con": -1.64,
+      "fit": 6.09,
+      "fat": 7.73,
+      "con": -1.63,
       "date": "2026-11-27"
      },
      "5k": {
@@ -19244,17 +20009,17 @@
      },
      {
       "日期": "2026-11-27",
-      "体能": 6.1,
-      "疲劳": 7.74,
-      "状态": -1.64,
+      "体能": 6.09,
+      "疲劳": 7.73,
+      "状态": -1.63,
       "负荷": 11.8
      }
     ],
     "summary": {
      "日期": "2026-11-27",
-     "体能": 6.1,
-     "疲劳": 7.74,
-     "状态": -1.64,
+     "体能": 6.09,
+     "疲劳": 7.73,
+     "状态": -1.63,
      "负荷": 11.8
     },
     "last_day": "2026-11-27",
@@ -19266,9 +20031,9 @@
  },
  "current": {
   "today": {
-   "体能": 6.1,
-   "疲劳": 7.74,
-   "状态": -1.64,
+   "体能": 6.09,
+   "疲劳": 7.73,
+   "状态": -1.63,
    "评估": "正常训练",
    "说明": "正常训练，可继续进行训练，身体在刺激与恢复过程中持续变强"
   },
@@ -19279,7 +20044,7 @@
   "recovery": {
    "完全休息_小时": 48.6,
    "减量50%_小时": 142.0,
-   "减量20%_小时": 1679.8
+   "减量20%_小时": 1703.8
   },
   "date": "2026-11-27"
  },
