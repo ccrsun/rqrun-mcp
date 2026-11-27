@@ -302,7 +302,7 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
         <div class="hint">柱：公里（左轴）· 线：训练负荷（右轴）</div>
         <div id="m-vol" class="chart"></div></div>
       <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>跑力值 / 月末</h3></div>
-        <div class="hint">取每月最后一次记录后的跑力</div>
+        <div class="hint">左轴跑力（取每月最后一次记录）· 右轴平均配速，越快越靠上</div>
         <div id="m-rl" class="chart"></div></div>
       <div class="panel"><div class="panel-head"><span class="idx">05</span><h3>体能 / 疲劳 / 状态 · 月末</h3></div>
         <div class="hint">取当月最后一天的训练状态</div>
@@ -335,7 +335,7 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
         <div class="hint">柱：公里（左轴）· 线：训练负荷（右轴）</div>
         <div id="w-vol" class="chart"></div></div>
       <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>跑力值 / 周末</h3></div>
-        <div class="hint">取每周最后一次记录后的跑力</div>
+        <div class="hint">左轴跑力（取每周最后一次记录）· 右轴平均配速，越快越靠上</div>
         <div id="w-rl" class="chart"></div></div>
       <div class="panel"><div class="panel-head"><span class="idx">05</span><h3>体能 / 疲劳 / 状态 · 周末</h3></div>
         <div class="hint">取当周最后一天（周日或今天）的训练状态</div>
@@ -482,20 +482,42 @@ function volumeOption(rows) {
 
 function rlOption(rows, showLabel) {
   const P = palette();
+  const pace = rows.map(r => (r.km > 0 && r.sec > 0) ? r.sec / 60 / r.km : null);
   return Object.assign(baseText(P), {
-    color: [P.c[0]],
-    tooltip: Object.assign(baseText(P).tooltip, { trigger: "axis" }),
-    grid: { top: 26, left: 42, right: 20, bottom: 28 },
+    color: [P.c[0], P.c[1]],
+    tooltip: Object.assign(baseText(P).tooltip, {
+      trigger: "axis",
+      formatter: function (ps) {
+        if (!ps.length) return "";
+        let s = "<b>" + ps[0].axisValue + "</b>";
+        ps.forEach(function (p) {
+          const v = p.value;
+          s += "<br>" + p.marker + p.seriesName + "：" +
+            (v == null ? "-" : (p.seriesName === "平均配速" ? fmtPace(v * 60) : v));
+        });
+        return s;
+      }
+    }),
+    grid: { top: 26, left: 42, right: 52, bottom: 28 },
     xAxis: { type: "category", data: rows.map(r => r.period), boundaryGap: false,
              axisTick: { show: false }, axisLine: { lineStyle: { color: P.grid } },
              axisLabel: { fontSize: 10.5, color: P.text } },
-    yAxis: { type: "value", scale: true, name: "RL", nameTextStyle: { fontSize: 10, color: P.muted },
-             axisLabel: { fontSize: 10.5, color: P.text },
-             splitLine: { lineStyle: { color: P.grid } } },
-    series: [{ name: "跑力", type: "line", data: rows.map(r => r.rl), symbolSize: 5,
-               connectNulls: true, lineStyle: { width: 2 },
-               areaStyle: { opacity: .07 },
-               label: { show: showLabel, position: "top", fontSize: 9.5, color: P.muted } }]
+    yAxis: [
+      { type: "value", scale: true, name: "RL", nameTextStyle: { fontSize: 10, color: P.muted },
+        axisLabel: { fontSize: 10.5, color: P.text },
+        splitLine: { lineStyle: { color: P.grid } } },
+      { type: "value", inverse: true, scale: true, name: "配速",
+        nameTextStyle: { fontSize: 10, color: P.muted },
+        axisLabel: { fontSize: 10, color: P.text, formatter: v => fmtPace(v * 60) },
+        splitLine: { show: false } }
+    ],
+    series: [
+      { name: "跑力", type: "line", data: rows.map(r => r.rl), symbolSize: 5,
+        connectNulls: true, lineStyle: { width: 2 }, areaStyle: { opacity: .07 },
+        label: { show: showLabel, position: "top", fontSize: 9.5, color: P.muted } },
+      { name: "平均配速", type: "line", yAxisIndex: 1, data: pace, symbolSize: 4,
+        connectNulls: true, lineStyle: { width: 2, type: "dashed" } }
+    ]
   });
 }
 
