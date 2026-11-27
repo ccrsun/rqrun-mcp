@@ -292,18 +292,18 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
 
   <section id="panel-monthly">
     <div class="grid">
-      <div class="panel"><div class="panel-head"><span class="idx">01</span><h3>步频 / 步幅趋势</h3></div>
-        <div class="hint">左轴步频 spm · 右轴步幅 m · 月度均值</div>
-        <div id="m-form" class="chart"></div></div>
-      <div class="panel"><div class="panel-head"><span class="idx">02</span><h3>强度结构趋势</h3></div>
-        <div class="hint">按负荷占比：低强度 Z0–Z2 · 阈值 Z3 · 高强度 Z4–Z5</div>
-        <div id="m-int" class="chart"></div></div>
-      <div class="panel"><div class="panel-head"><span class="idx">03</span><h3>跑量与负荷</h3></div>
+      <div class="panel"><div class="panel-head"><span class="idx">01</span><h3>跑量与负荷</h3></div>
         <div class="hint">柱：公里（左轴）· 线：训练负荷（右轴）</div>
         <div id="m-vol" class="chart"></div></div>
-      <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>跑力值 / 月末</h3></div>
-        <div class="hint">左轴跑力（取每月最后一次记录）· 右轴平均配速，越快越靠上</div>
+      <div class="panel"><div class="panel-head"><span class="idx">02</span><h3>跑力值 / 月末</h3></div>
+        <div class="hint">左轴跑力（取每月最后一次记录）· 右轴平均配速，越靠下越快</div>
         <div id="m-rl" class="chart"></div></div>
+      <div class="panel"><div class="panel-head"><span class="idx">03</span><h3>步频 / 步幅趋势</h3></div>
+        <div class="hint">左轴步频 spm（最低 120）· 右轴步幅 m（最低 0.50）· 月度均值</div>
+        <div id="m-form" class="chart"></div></div>
+      <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>强度结构趋势</h3></div>
+        <div class="hint">按负荷占比：低强度 Z0–Z2 · 阈值 Z3 · 高强度 Z4–Z5</div>
+        <div id="m-int" class="chart"></div></div>
       <div class="panel"><div class="panel-head"><span class="idx">05</span><h3>体能 / 疲劳 / 状态 · 月末</h3></div>
         <div class="hint">取当月最后一天的训练状态</div>
         <div id="m-st" class="chart"></div></div>
@@ -325,18 +325,18 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
 
   <section id="panel-weekly" hidden>
     <div class="grid">
-      <div class="panel"><div class="panel-head"><span class="idx">01</span><h3>步频 / 步幅趋势</h3></div>
-        <div class="hint">左轴步频 spm · 右轴步幅 m · 周均值</div>
-        <div id="w-form" class="chart"></div></div>
-      <div class="panel"><div class="panel-head"><span class="idx">02</span><h3>强度结构趋势</h3></div>
-        <div class="hint">按负荷占比：低强度 Z0–Z2 · 阈值 Z3 · 高强度 Z4–Z5</div>
-        <div id="w-int" class="chart"></div></div>
-      <div class="panel"><div class="panel-head"><span class="idx">03</span><h3>跑量与负荷</h3></div>
+      <div class="panel"><div class="panel-head"><span class="idx">01</span><h3>跑量与负荷</h3></div>
         <div class="hint">柱：公里（左轴）· 线：训练负荷（右轴）</div>
         <div id="w-vol" class="chart"></div></div>
-      <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>跑力值 / 周末</h3></div>
-        <div class="hint">左轴跑力（取每周最后一次记录）· 右轴平均配速，越快越靠上</div>
+      <div class="panel"><div class="panel-head"><span class="idx">02</span><h3>跑力值 / 周末</h3></div>
+        <div class="hint">左轴跑力（取每周最后一次记录）· 右轴平均配速，越靠下越快</div>
         <div id="w-rl" class="chart"></div></div>
+      <div class="panel"><div class="panel-head"><span class="idx">03</span><h3>步频 / 步幅趋势</h3></div>
+        <div class="hint">左轴步频 spm（最低 120）· 右轴步幅 m（最低 0.50）· 周均值</div>
+        <div id="w-form" class="chart"></div></div>
+      <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>强度结构趋势</h3></div>
+        <div class="hint">按负荷占比：低强度 Z0–Z2 · 阈值 Z3 · 高强度 Z4–Z5</div>
+        <div id="w-int" class="chart"></div></div>
       <div class="panel"><div class="panel-head"><span class="idx">05</span><h3>体能 / 疲劳 / 状态 · 周末</h3></div>
         <div class="hint">取当周最后一天（周日或今天）的训练状态</div>
         <div id="w-st" class="chart"></div></div>
@@ -506,7 +506,7 @@ function rlOption(rows, showLabel) {
       { type: "value", scale: true, name: "RL", nameTextStyle: { fontSize: 10, color: P.muted },
         axisLabel: { fontSize: 10.5, color: P.text },
         splitLine: { lineStyle: { color: P.grid } } },
-      { type: "value", inverse: true, scale: true, name: "配速",
+      { type: "value", scale: true, name: "配速",
         nameTextStyle: { fontSize: 10, color: P.muted },
         axisLabel: { fontSize: 10, color: P.text, formatter: v => fmtPace(v * 60) },
         splitLine: { show: false } }
@@ -572,9 +572,9 @@ function formOption(rows) {
              axisTick: { show: false }, axisLine: { lineStyle: { color: P.grid } },
              axisLabel: { fontSize: 10.5, color: P.text } },
     yAxis: [
-      { type: "value", name: "spm", scale: true, nameTextStyle: { fontSize: 10, color: P.muted },
+      { type: "value", name: "spm", min: 120, scale: true, nameTextStyle: { fontSize: 10, color: P.muted },
         axisLabel: { fontSize: 10.5, color: P.text }, splitLine: { lineStyle: { color: P.grid } } },
-      { type: "value", name: "m", scale: true, nameTextStyle: { fontSize: 10, color: P.muted },
+      { type: "value", name: "m", min: 0.5, scale: true, nameTextStyle: { fontSize: 10, color: P.muted },
         axisLabel: { fontSize: 10.5, color: P.text, formatter: v => v.toFixed(2) }, splitLine: { show: false } }
     ],
     series: [
