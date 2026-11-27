@@ -99,15 +99,24 @@ body {
                 font-weight:500; margin-left:3px; letter-spacing:.02em; }
 .mini i { font-style:normal; font-size:10.5px; color:var(--muted); font-family:"IBM Plex Mono",monospace; }
 
-/* ---------- tabs ---------- */
-.tabs { position:sticky; top:0; z-index:30; display:flex; gap:6px; padding:10px 0 12px;
-        margin-bottom:6px; background:color-mix(in srgb, var(--bg) 88%, transparent);
-        backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
+/* ---------- tabs + live status ---------- */
+.tabbar { position:sticky; top:0; z-index:30; display:flex; align-items:center; justify-content:space-between;
+          gap:14px; flex-wrap:wrap; padding:10px 0 12px; margin-bottom:6px;
+          background:color-mix(in srgb, var(--bg) 88%, transparent);
+          backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
+.tabs { display:flex; gap:6px; }
 .tabs button { font:inherit; font-size:13px; font-weight:500; color:var(--muted);
                padding:8px 18px; border:1px solid transparent; border-radius:999px;
                background:transparent; cursor:pointer; transition:all .15s; }
 .tabs button:hover { color:var(--text); }
 .tabs button.active { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:600; }
+.status-strip { display:flex; align-items:center; gap:18px; padding:2px 2px; }
+.chip { display:flex; align-items:baseline; gap:6px; white-space:nowrap; }
+.chip .tag { font-family:"IBM Plex Mono",monospace; font-size:9.5px; letter-spacing:.1em; color:var(--faint); }
+.chip b { font-family:"Barlow Condensed","PingFang SC",sans-serif; font-weight:600; font-size:22px;
+          line-height:1; font-variant-numeric:tabular-nums; }
+.chip i { font-style:normal; font-size:10px; color:var(--muted); }
+.chip.neg b { color:var(--c4); }
 
 /* ---------- panels ---------- */
 .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(460px,1fr)); gap:16px; }
@@ -167,9 +176,13 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
   .brand-copy h1 { font-size:14px; }
   .top-actions { width:100%; justify-content:space-between; }
   .year-field { flex:1; justify-content:center; }
-  .tabs { overflow-x:auto; scrollbar-width:none; padding:8px 0 10px; }
+  .tabbar { gap:6px; padding:8px 0 10px; }
+  .tabs { overflow-x:auto; scrollbar-width:none; }
   .tabs::-webkit-scrollbar { display:none; }
   .tabs button { padding:7px 15px; white-space:nowrap; }
+  .status-strip { width:100%; justify-content:space-between; gap:8px; padding:2px 2px 0;
+                  border-top:1px solid var(--line-soft); }
+  .chip b { font-size:20px; }
   .hero-kpi { padding:18px 18px 16px; }
   .hero-num b { font-size:62px; }
   .mini { min-height:84px; padding:12px 13px; }
@@ -217,11 +230,17 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
     </div>
   </section>
 
-  <nav class="tabs">
-    <button class="active" data-tab="monthly">月度</button>
-    <button data-tab="weekly">周度</button>
-    <button data-tab="status">训练状态</button>
-  </nav>
+  <div class="tabbar">
+    <nav class="tabs">
+      <button class="active" data-tab="monthly">月度</button>
+      <button data-tab="weekly">周度</button>
+    </nav>
+    <div class="status-strip" id="statusStrip">
+      <div class="chip"><span class="tag">CTL</span><b id="c-fit">-</b><i>体能</i></div>
+      <div class="chip"><span class="tag">ATL</span><b id="c-fat">-</b><i>疲劳</i></div>
+      <div class="chip" id="c-con-chip"><span class="tag">TSB</span><b id="c-con">-</b><i id="c-con-sub">状态</i></div>
+    </div>
+  </div>
 
   <section id="panel-monthly">
     <div class="grid">
@@ -277,26 +296,10 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
     </div>
   </section>
 
-  <section id="panel-status" hidden>
-    <div class="panel">
-      <div class="panel-head"><span class="idx">01</span><h3>当前训练状态</h3></div>
-      <div class="hint">体能≈CTL，疲劳≈ATL，状态=体能−疲劳（≈TSB）；状态为负表示疲劳累积</div>
-      <div class="stat-grid">
-        <div class="stat"><div class="label">Fitness</div><div class="value" id="c-fit">-</div><div class="sub">CTL 体能</div></div>
-        <div class="stat"><div class="label">Fatigue</div><div class="value" id="c-fat">-</div><div class="sub">ATL 疲劳</div></div>
-        <div class="stat"><div class="label">Form</div><div class="value" id="c-con">-</div><div class="sub" id="c-con-sub">TSB 状态</div></div>
-        <div class="stat"><div class="label">Recovery</div><div class="value" id="c-rec">-</div><div class="sub" id="c-rec-sub">完全恢复</div></div>
-        <div class="stat"><div class="label">This week</div><div class="value" id="c-week">-</div><div class="sub" id="c-week-sub">本周训练</div></div>
-      </div>
-      <div class="hint" id="c-note"></div>
-      <div class="hint" style="margin-top:6px">历史状态：月末值见「月度」页签，周末值见「周度」页签。</div>
-    </div>
-  </section>
-
   <footer>
     公里 / 次数 / 负荷取自 RQrun 周期统计，与 App 月汇总一致；周度按自然周加总，跨年周只计本年度日期。<br>
     跑力取周期内最后一次记录后的 RL，年度值采用 RQrun 分年统计口径；预估成绩由跑力换算，仅供趋势参考。<br>
-    训练状态来自 RQrun Analytics：状态为负表示疲劳累积；数据只读。
+    顶部 CTL / ATL / TSB 为当前值（截至最新记录日）；月度、周度页签内为对应周期末的历史状态，负值表示疲劳累积。
   </footer>
 </div>
 
@@ -562,24 +565,16 @@ function renderYear(year) {
   document.getElementById("w-tbody").innerHTML = ws.map(rowHtml).join("");
 }
 
-function renderCurrent() {
+function renderStatusStrip() {
   const cur = DATA.current || {};
-  const t = cur.today || {}, rec = cur.recovery || {}, wk = cur.week || {};
+  const t = cur.today || {};
   document.getElementById("c-fit").textContent = t["体能"] != null ? t["体能"] : "-";
   document.getElementById("c-fat").textContent = t["疲劳"] != null ? t["疲劳"] : "-";
   document.getElementById("c-con").textContent = t["状态"] != null ? t["状态"] : "-";
-  document.getElementById("c-con-sub").textContent =
-    t["状态"] != null && t["状态"] < 0 ? "TSB · 疲劳累积" : "TSB 状态";
-  document.getElementById("c-rec").innerHTML =
-    (rec["完全休息_小时"] != null ? rec["完全休息_小时"] : "-") + "<small> h</small>";
-  document.getElementById("c-rec-sub").textContent =
-    rec["减量50%_小时"] != null ? "减量 50% 约 " + rec["减量50%_小时"] + " h" : "完全恢复";
-  document.getElementById("c-week").innerHTML =
-    (wk["距离_km"] != null ? wk["距离_km"] : "-") + "<small> km</small>";
-  document.getElementById("c-week-sub").textContent =
-    wk["负荷"] != null ? "本周负荷 " + wk["负荷"] : "本周训练";
-  document.getElementById("c-note").textContent =
-    "数据截至 " + (cur.date || "-") + (t["说明"] ? " · " + t["说明"] : "");
+  const neg = t["状态"] != null && t["状态"] < 0;
+  document.getElementById("c-con-sub").textContent = neg ? "状态 · 疲劳累积" : "状态";
+  document.getElementById("c-con-chip").classList.toggle("neg", neg);
+  document.getElementById("statusStrip").title = "当前值 · 数据截至 " + (cur.date || "-");
 }
 
 const sel = document.getElementById("yearSel");
@@ -603,7 +598,7 @@ document.querySelectorAll(".tabs button").forEach(function (btn) {
     document.querySelectorAll(".tabs button").forEach(function (b) { b.classList.remove("active"); });
     btn.classList.add("active");
     const tab = btn.dataset.tab;
-    ["monthly", "weekly", "status"].forEach(function (name) {
+    ["monthly", "weekly"].forEach(function (name) {
       document.getElementById("panel-" + name).hidden = tab !== name;
     });
     Object.keys(charts).forEach(function (k) { charts[k].resize(); });
@@ -615,7 +610,7 @@ window.addEventListener("resize", function () {
 });
 
 renderYear(currentYear);
-renderCurrent();
+renderStatusStrip();
 </script>
 </body>
 </html>
