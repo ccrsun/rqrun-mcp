@@ -253,9 +253,9 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
       <div class="panel"><div class="panel-head"><span class="idx">03</span><h3>体能 / 疲劳 / 状态 · 月末</h3></div>
         <div class="hint">取当月最后一天的训练状态</div>
         <div id="m-st" class="chart"></div></div>
-      <div class="panel wide"><div class="panel-head"><span class="idx">04</span><h3>预估完赛成绩</h3></div>
+      <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>预估完赛成绩</h3></div>
         <div class="hint">按周期末跑力经 RQrun 预测模型换算，非实测成绩</div>
-        <div id="m-pred" class="chart" style="height:336px"></div></div>
+        <div id="m-pred" class="chart"></div></div>
     </div>
     <div class="panel table-panel">
       <div class="panel-head"><span class="idx">05</span><h3>月度明细</h3></div>
@@ -280,9 +280,9 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
       <div class="panel"><div class="panel-head"><span class="idx">03</span><h3>体能 / 疲劳 / 状态 · 周末</h3></div>
         <div class="hint">取当周最后一天（周日或今天）的训练状态</div>
         <div id="w-st" class="chart"></div></div>
-      <div class="panel wide"><div class="panel-head"><span class="idx">04</span><h3>预估完赛成绩</h3></div>
+      <div class="panel"><div class="panel-head"><span class="idx">04</span><h3>预估完赛成绩</h3></div>
         <div class="hint">同月度口径，按当周周末跑力换算</div>
-        <div id="w-pred" class="chart" style="height:336px"></div></div>
+        <div id="w-pred" class="chart"></div></div>
     </div>
     <div class="panel table-panel">
       <div class="panel-head"><span class="idx">05</span><h3>周度明细</h3></div>
@@ -299,7 +299,7 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
   <footer>
     公里 / 次数 / 负荷取自 RQrun 周期统计，与 App 月汇总一致；周度按自然周加总，跨年周只计本年度日期。<br>
     跑力取周期内最后一次记录后的 RL，年度值采用 RQrun 分年统计口径；预估成绩由跑力换算，仅供趋势参考。<br>
-    顶部 CTL / ATL / TSB 为当前值（截至最新记录日）；月度、周度页签内为对应周期末的历史状态，负值表示疲劳累积。
+    顶部 CTL / ATL / TSB 为所选年度末的状态值（当年为最新一天）；月度、周度页签内为对应周期末的历史状态，负值表示疲劳累积。
   </footer>
 </div>
 
@@ -563,18 +563,15 @@ function renderYear(year) {
 
   document.getElementById("m-tbody").innerHTML = ms.map(rowHtml).join("");
   document.getElementById("w-tbody").innerHTML = ws.map(rowHtml).join("");
-}
 
-function renderStatusStrip() {
-  const cur = DATA.current || {};
-  const t = cur.today || {};
-  document.getElementById("c-fit").textContent = t["体能"] != null ? t["体能"] : "-";
-  document.getElementById("c-fat").textContent = t["疲劳"] != null ? t["疲劳"] : "-";
-  document.getElementById("c-con").textContent = t["状态"] != null ? t["状态"] : "-";
-  const neg = t["状态"] != null && t["状态"] < 0;
+  const sm = st.summary || {};
+  document.getElementById("c-fit").textContent = sm["体能"] != null ? sm["体能"] : "-";
+  document.getElementById("c-fat").textContent = sm["疲劳"] != null ? sm["疲劳"] : "-";
+  document.getElementById("c-con").textContent = sm["状态"] != null ? sm["状态"] : "-";
+  const neg = sm["状态"] != null && sm["状态"] < 0;
   document.getElementById("c-con-sub").textContent = neg ? "状态 · 疲劳累积" : "状态";
   document.getElementById("c-con-chip").classList.toggle("neg", neg);
-  document.getElementById("statusStrip").title = "当前值 · 数据截至 " + (cur.date || "-");
+  document.getElementById("statusStrip").title = year + " 年 · 数据截至 " + (st.last_day || "-");
 }
 
 const sel = document.getElementById("yearSel");
@@ -610,7 +607,6 @@ window.addEventListener("resize", function () {
 });
 
 renderYear(currentYear);
-renderStatusStrip();
 </script>
 </body>
 </html>
