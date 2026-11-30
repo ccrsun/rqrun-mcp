@@ -373,7 +373,7 @@ footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
     <div class="panel">
       <div class="panel-head"><span class="idx">CMP</span><h3>跑力趋势对比</h3>
         <span class="range" id="cmp-range"></span></div>
-      <div class="hint">横轴为区间内第 n 天（自各自起始日算）；曲线为 RQ 跑力（训练后更新）</div>
+      <div class="hint">横轴 Dn = 区间内第 n 个自然日（自各自起始日算）；曲线为 RQ 跑力（训练后更新）</div>
       <div class="cmp-bar">
         <div class="cmp-set"><b>A</b><input type="date" id="cmp-a1"><span>→</span>
           <input type="date" id="cmp-a2"><em id="a-info"></em></div>
@@ -970,7 +970,7 @@ function cmpRender() {
     grid: { top: 34, left: 46, right: 20, bottom: 34 },
     xAxis: {
       type: "category", boundaryGap: false,
-      data: Array.from({ length: span }, function (_, i) { return String(i + 1); }),
+      data: Array.from({ length: span }, function (_, i) { return "D" + (i + 1); }),
       axisTick: { show: false }, axisLine: { lineStyle: { color: P.grid } },
       axisLabel: { fontSize: 10.5, color: P.text, hideOverlap: true }
     },
